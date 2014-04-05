@@ -1,6 +1,6 @@
 ##About
 The NancyFx adapter adds the metrics provided by the [Metrics.NET](https://github.com/etishor/Metrics.NET) to the awesome [NancyFx](http://nancyfx.org/) web framework.
-The adapter registers metrics related to Nancy's functionality, but also configures a route where the metrics can be accessed in JSON and human readable format. 
+The adapter registers metrics related to Nancy's functionality, but also configures a route where the metrics can be accessed in JSON and human readable format. A [visualization app](https://github.com/etishor/Metrics.NET/wiki/Metrics.Flot-Visualization) is also provided using the [jquery flot](http://www.flotcharts.org/) library.
 
 ##Instalation
 The NancyFx Metrics Adapter is available on NuGet and can be installed with the following command:
@@ -18,7 +18,8 @@ The Nancy.Metrics adapter providers the following Global configurable metrics:
 * Global Active Requests Counter (number of current concurrent requests)
 
 The the values of the current metrics can be accessed (if enabled) at the following endpoints:
-* /metrics - as human readable text
+* /metrics/ - as visualization app that uses the json endpoint for updates
+* /metrics/text - as human readable text
 * /metrics/json - as JSON
 
 To enable the Global metrics, in the ApplicationStartup method of your Nancy bootstrapper you need to add:
