@@ -5,9 +5,7 @@ The adapter registers metrics related to Nancy's functionality, but also configu
 ##Instalation
 The NancyFx Metrics Adapter is available on NuGet and can be installed with the following command:
 
-    Install-Package NancyFx.Metrics -Pre
-
-(the -Pre is necessary as the library is currently in pre-release stage)
+    Install-Package NancyFx.Metrics
 
 ##Adapter Usage
 The Nancy.Metrics adapter providers the following Global configurable metrics:
