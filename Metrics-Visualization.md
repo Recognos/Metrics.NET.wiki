@@ -8,6 +8,8 @@ Start a HttpListener that will serve the visualization app and json & text
 Run app and open http://localhost:1234/ in a browser.
 If you are using NancyFx see [Nancy Adapter](https://github.com/etishor/Metrics.NET/wiki/NancyFX-Metrics-Adapter)
 
+The visualization app is now available at [Metrics.NET.FlotVisualization](https://github.com/etishor/Metrics.NET.FlotVisualization). 
+
 ###Console Report
 Schedule a console report to be run and displayed every 10 seconds:
 
