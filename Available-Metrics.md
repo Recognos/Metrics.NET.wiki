@@ -37,7 +37,7 @@ A counter is a simple 64-bit integer that can be incremented and decremented.
 ```
 
 ##Meter
-A meter measures the rate at which an event occurs. From the original library [documentation](http://metrics.codahale.com/manual/core/#man-core-meters):
+A meter measures the rate at which an event occurs. From the [Java library documentation](http://metrics.codahale.com/manual/core/#man-core-meters):
 
 > Meters measure the rate of the events in a few different ways. The mean rate is the average rate of events. It’s generally useful for trivia, but as it represents the total rate for your application’s entire lifetime (e.g., the total number of requests handled, divided by the number of seconds the process has been running), it doesn’t offer a sense of recency. Luckily, meters also record three different exponentially-weighted moving average rates: the 1-, 5-, and 15-minute moving averages. Just like the Unix load averages visible in uptime or top.
 
@@ -59,5 +59,28 @@ A meter measures the rate at which an event occurs. From the original library [d
     }
 ```
 ##Histogram
+A Histogram measures the distribution of values in a stream of data. From the [Java library documentation](http://metrics.codahale.com/manual/core/#man-core-histograms)
+
+> Histogram metrics allow you to measure not just easy things like the min, mean, max, and standard deviation of values, but also [quantiles](http://en.wikipedia.org/wiki/Quantile) like the median or 95th percentile.
+
+> Traditionally, the way the median (or any other quantile) is calculated is to take the entire data set, sort it, and take the value in the middle (or 1% from the end, for the 99th percentile). This works for small data sets, or batch processing systems, but not for high-throughput, low-latency services.
+
+> The solution for this is to sample the data as it goes through. By maintaining a small, manageable reservoir which is statistically representative of the data stream as a whole, we can quickly and easily calculate quantiles which are valid approximations of the actual quantiles. This technique is called reservoir sampling.
+
+```csharp
+    private static readonly Histogram histogram = Metric.Histogram("SearchResultSize", Unit.Items);
+    public void Search(string keyword)
+    {
+        var results = ActualSearch(keyword);
+        histogram.Update(results.Length);
+    }
+```
+
+Out of the box three sampling types are provided: 
+* Exponentially Decaying Reservoir - produces quantiles which are representative of (roughly) the last five minutes of data
+* Uniform Reservoir - produces quantiles which are valid for the entirely of the histogram’s lifetime
+* Sliding Window Reservoir - produces quantiles which are representative of the past N measurements
+
+More information about the reservoir types can be found in the [Java library documentation](http://metrics.codahale.com/manual/core/#man-core-histograms)
 
 ##Timer
