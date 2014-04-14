@@ -12,6 +12,7 @@ The library and the adapters are available on NuGet:
 ###Documentation
 
 * [Available Metrics](https://github.com/etishor/Metrics.NET/wiki/Available-Metrics)
+* [Health Checks](https://github.com/etishor/Metrics.NET/wiki/Health-Checks)
 * [Metric Visualization](https://github.com/etishor/Metrics.NET/wiki/Metrics-Visualization)
 * [NancyFx Adapter](https://github.com/etishor/Metrics.NET/wiki/NancyFX-Metrics-Adapter)
 
