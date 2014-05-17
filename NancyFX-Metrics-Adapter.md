@@ -30,11 +30,10 @@ To enable the Global metrics, in the ApplicationStartup method of your Nancy boo
         Metric.Config
             .WithPerformanceCounters(c => c.RegisterAll())
             .WithReporting(r => r.StartConsoleReport(TimeSpan.FromSeconds(30)))
-            .WithNancy(nancy =>
-            {
-                nancy.WithGlobalMetrics(c => c.RegisterAllMetrics(pipelines));
-                nancy.WithMetricsModule();
-            });
+            .WithNancy(config => config
+                .WithGlobalMetrics(c => c.RegisterAllMetrics(pipelines))
+                .WithMetricsModule()
+            );
     }
 ```
 
