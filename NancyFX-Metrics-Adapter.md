@@ -27,9 +27,14 @@ To enable the Global metrics, in the ApplicationStartup method of your Nancy boo
     {
         base.ApplicationStartup(container, pipelines);
 
-        NancyMetrics.Configure()
-            .WithGlobalMetrics(config => config.RegisterAllMetrics(pipelines))
-            .WithMetricsEndpoint(); // by default metrics are exposed at /metrics and /metrics/json
+        Metric.Config
+            .WithPerformanceCounters(c => c.RegisterAll())
+            .WithReporting(r => r.StartConsoleReport(TimeSpan.FromSeconds(30)))
+            .WithNancy(nancy =>
+            {
+                nancy.WithGlobalMetrics(c => c.RegisterAllMetrics(pipelines));
+                nancy.WithMetricsModule();
+            });
     }
 ```
 
