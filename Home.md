@@ -9,6 +9,20 @@ The library and the adapters are available on NuGet:
     Install-Package NancyFx.Metrics
 ```
 
+###Configuration
+```csharp
+using Metrics;
+
+Metric.Config
+    .WithPerformanceCounters(c => c.RegisterAll())
+    .WithReporting(config => config
+        .WithHttpListenerEndpoint("http://localhost:1234/")
+        .WithConsoleReport(TimeSpan.FromSeconds(30))
+        .WithCSVReports(@"c:\temp\reports\", TimeSpan.FromSeconds(10))
+        .WithTextFileReport(@"C:\temp\reports\metrics.txt", TimeSpan.FromSeconds(10))
+    );
+```
+
 ###Documentation
 
 * [Available Metrics](https://github.com/etishor/Metrics.NET/wiki/Available-Metrics)
