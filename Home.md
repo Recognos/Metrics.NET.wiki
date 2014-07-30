@@ -7,6 +7,7 @@ The library and the adapters are available on NuGet:
 ```
     Install-Package Metrics.NET
     Install-Package NancyFx.Metrics
+    Install-Package Owin.Metrics
 ```
 
 ###Configuration
