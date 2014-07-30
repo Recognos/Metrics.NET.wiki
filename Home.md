@@ -30,6 +30,7 @@ Metric.Config
 * [Health Checks](https://github.com/etishor/Metrics.NET/wiki/Health-Checks)
 * [Metric Visualization](https://github.com/etishor/Metrics.NET/wiki/Metrics-Visualization)
 * [NancyFx Adapter](https://github.com/etishor/Metrics.NET/wiki/NancyFX-Metrics-Adapter)
+* [Owin Adapter](https://github.com/etishor/Metrics.NET/wiki/OWIN-Metrics-Adapter)
 
 The sample folder in the repository contains some usage samples.
 
