@@ -66,3 +66,16 @@ app.UseMetrics(metrics => metrics.WithReporting(r => r.WithConsoleReport(TimeSpa
                 });
 ```
 Additional custom metrics can by registered using the Metric static class in the Metrics.NET library.
+
+The OWIN middleware is able to ignore specified endpoints from metrics calculation. The endpoints can be set via the metrics config as an array of regex patterns.
+
+```
+             Metric.Config
+                .WithOwin(middleware => app.Use(middleware), config => config
+                    .WithRequestMetricsConfig(c => c.WithAllOwinMetrics(), new[]
+                    {
+                        new Regex("(?i)^FirstRouteToIgnore"),
+                        new Regex("(?i)^SecondRouteToIgnore")
+                    })
+                );
+```
