@@ -24,6 +24,22 @@ Metric.Config
     );
 ```
 
+###App.Config settings
+```xml
+<!-- Completely disable all metrics -->
+<add key="Metrics.CompetelyDisableMetrics" value="true"/>
+
+<!-- Equivalent of calling Metric.Config.WithHttpEndpoint("http://localhost:1234/") -->
+<add key="Metrics.HttpListener.HttpUriPrefix" value="http://localhost:1234/"/>
+
+<!-- Equivalent of calling 
+Metric.Config.WithReporting(config => 
+config.WithCSVReports(@"..\MetricsCSV\", TimeSpan.FromSeconds(10))
+-->
+<add key="Metrics.CSV.Path" value="..\MetricsCSV\"/>
+<add key="Metrics.CSV.Interval.Seconds" value="10"/>
+```
+
 ###Documentation
 
 * [Available Metrics](https://github.com/etishor/Metrics.NET/wiki/Available-Metrics)
