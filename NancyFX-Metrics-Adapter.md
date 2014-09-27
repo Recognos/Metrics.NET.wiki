@@ -5,7 +5,7 @@ The adapter registers metrics related to Nancy's functionality, but also configu
 ##Instalation
 The NancyFx Metrics Adapter is available on NuGet and can be installed with the following command:
 
-    Install-Package NancyFx.Metrics
+    Install-Package Nancy.Metrics
 
 ##Adapter Usage
 The Nancy.Metrics adapter providers the following Global configurable metrics:
@@ -30,10 +30,7 @@ To enable the Global metrics, in the ApplicationStartup method of your Nancy boo
         Metric.Config
             .WithPerformanceCounters(c => c.RegisterAll())
             .WithReporting(r => r.StartConsoleReport(TimeSpan.FromSeconds(30)))
-            .WithNancy(config => config
-                .WithGlobalMetrics(c => c.RegisterAllMetrics(pipelines))
-                .WithMetricsModule()
-            );
+            .WithNancy(pipelines);
     }
 ```
 
