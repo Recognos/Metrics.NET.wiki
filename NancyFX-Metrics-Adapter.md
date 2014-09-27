@@ -28,9 +28,9 @@ To enable the Global metrics, in the ApplicationStartup method of your Nancy boo
         base.ApplicationStartup(container, pipelines);
 
         Metric.Config
-            .WithPerformanceCounters(c => c.RegisterAll())
-            .WithReporting(r => r.StartConsoleReport(TimeSpan.FromSeconds(30)))
-            .WithNancy(pipelines);
+                .WithAllCounters()
+                .WithReporting(r => r.WithConsoleReport(TimeSpan.FromSeconds(30)))
+                .WithNancy(pipelines);
     }
 ```
 
