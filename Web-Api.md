@@ -7,7 +7,8 @@ Configuring WebApi requires an additional step to display a request's route temp
 ```
     public class SetOwinRouteTemplateMessageHandler : DelegatingHandler
     {
-        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, 
+CancellationToken cancellationToken)
         {
             var owinContext = request.GetOwinContext();
             if (owinContext == null) return base.SendAsync(request, cancellationToken);
