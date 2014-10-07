@@ -17,7 +17,7 @@ The Owin.Metrics adapter providers the following Global configurable metrics:
 The the values of the current metrics can be accessed (if enabled) at the following endpoints:
 * /metrics/ - as visualization app that uses the json endpoint for updates
 * /text - as human readable text
-* /json - as JSON
+* /json - as JSON - defaults to version one. For later versions use /v{version-number}/json
 * /health - for health checks in JSON format
 
 To enable the Global metrics, in the Configuration method of your OWIN StartUp class you need to add:
