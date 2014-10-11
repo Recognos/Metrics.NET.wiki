@@ -9,13 +9,14 @@ By default all the metrics declared are kept into a global metrics context. The 
 Whenever you register a metric by using the Metric static helper class the metric is added to the global context:
 
 ```csharp
-    Timer requestTimer = Metric.Timer("HTTP Requests", Unit.Requests); // gets added to the global metrics context
+    // gets added to the global metrics context
+    Timer requestTimer = Metric.Timer("HTTP Requests", Unit.Requests); 
 ```
 
 However you can also add child contexts to the global context:
 
 ```csharp
-    // gets added to a context named "HTTP" that is a child context of the global context
+    // "HTTP" that is a child context of the global context
     Timer requestTimer = Metric.Context("HTTP").Timer("Requests", Unit.Requests); 
 ```
 
