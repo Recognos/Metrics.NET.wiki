@@ -1,5 +1,3 @@
-# Gauges
-
 A gauge is the simplest metric type. It represents an instantaneous value.
 
 The basic gauge is created from a function that returns a double value. There is also the possibility to create a Gauge based on a performance counter. For advanced scenarios, the library also provides a DerivedGauge, which represents a Gauge that derives its value from another Gauge:
