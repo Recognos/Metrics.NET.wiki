@@ -2,7 +2,7 @@ Counters represent 64-bit integer values that can be incremented and decremented
 
 Counters are registered by calling the appropriate methods on the static Metric class or on a child MetricsContext. See [metrics grouping & organization](https://github.com/etishor/Metrics.NET/wiki/Grouping-&-Organizing-Metrics) for details.
 
-#### Simple counter sample
+##### Simple counter sample
 
 ```csharp
 public class Cache
@@ -26,6 +26,8 @@ public class Cache
     }
 }
 ```
+
+##### Counting values from a set
 
 The Counter also provides the ability to track counters for each item from a finite set. For example, you have a system that processes a set of commands. In the Process method you need to count the total number of commands processed, but would also like to have a counter for each command type. If the number of commands is large, manually defining and incrementing each counter can be hard. 
 
