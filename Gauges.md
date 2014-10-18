@@ -14,5 +14,6 @@ Metric.PerformanceCounter("CPU Usage", "Processor", "% Processor Time",
 
 // gauge that transforms the value of another gauge    
 Metric.Advanced.Gauge("Kbytes gauge", 
-    () => new DerivedGauge(gaugeReturningValueInBytes, v => v / 1024.0 ), Unit.KiloBytes);
+    () => new DerivedGauge(gaugeReturningValueInBytes, v => v / 1024.0 ),
+    Unit.KiloBytes);
 ```
