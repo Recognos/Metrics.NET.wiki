@@ -5,29 +5,31 @@ Counters are registered by calling the appropriate methods on the static Metric 
 #### Simple counter sample
 
 ```csharp
-    public class Cache
+public class Cache
+{
+    private static readonly Counter counter =
+        Metric.Counter("ItemsInCache", Unit.Items);
+
+    private void AddItems(object[] items)
     {
-        private static readonly Counter counter = 
-            Metric.Counter("ItemsInCache", Unit.Items);
-
-        private void AddItems(object[] items)
-        {
-            counter.Increment(items.Length);
-        }
-
-        private void AddItem(object item)
-        {
-            counter.Increment();
-        }
-
-        private void RemoveItem(object item)
-        {
-            counter.Decrement();
-        }
+        counter.Increment(items.Length);
     }
+
+    private void AddItem(object item)
+    {
+        counter.Increment();
+    }
+
+    private void RemoveItem(object item)
+    {
+        counter.Decrement();
+    }
+}
 ```
 
-The Metrics.NET Counter also provides the ability to track counters for each item from a finite set. For example, you have a system that processes a set of commands. In the Process method you need to count the total number of commands processed, but would also like to have a counter for each command type. If the number of commands is large, manually defining and incrementing each counter can be hard. The counter can keep track of sub-counters for you:
+The Counter also provides the ability to track counters for each item from a finite set. For example, you have a system that processes a set of commands. In the Process method you need to count the total number of commands processed, but would also like to have a counter for each command type. If the number of commands is large, manually defining and incrementing each counter can be hard. 
+
+Luckily the counter can keep track of sub-counters for you:
 
 ```csharp
 public class SetCounterSample
@@ -51,7 +53,7 @@ public class SetCounterSample
 }
 ```
 
-After running some a few requests, the output of the counter in text format looks like this:
+After running a few requests, the output of the counter in text format looks like this:
 
 ```
     Command Counter
