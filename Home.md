@@ -22,6 +22,12 @@ Any application, from a long running service to a web app to a console app can b
 
 For a very good introduction on why metrics are necesary I highly recommand Coda Hale's [talk about metrics](https://www.youtube.com/watch?v=czes-oa0yik) and [slides](https://dl.dropboxusercontent.com/u/2744222/2011-04-09-Metrics-Metrics-Everywhere.pdf).
 
+## Why another port
+This port is also inspired and contains some code from [Daniel Crenna's port](https://github.com/danielcrenna/metrics-net) of the same library.
+
+I have decided to write another .NET port of the same library since Daniel does not actively maintain metrics-net. 
+I've also wanted to better understand the internals of the library and try to provide a better API, more suitable for the .NET world.
+
 ## Getting Started
 To start using the library, install the [Metrics.NET](https://www.nuget.org/packages/Metrics.NET/) NuGet package, using the package management UI or from the package management console run:
 
@@ -74,11 +80,6 @@ A demo of the visualization app is available [here](http://www.erata.net/Metrics
 
 ##License
 .NET Port of the awesome [Java metrics library by Coda Hale](https://github.com/dropwizard/metrics)
-
-This port is also inspired and contains some code from [Daniel Crenna's port](https://github.com/danielcrenna/metrics-net) of the same library.
-
-I have decided to write another .NET port of the same library since Daniel does not actively maintain metrics-net. 
-I've also wanted to better understand the internals of the library and try to provide a better API, more suitable for the .NET world.
 
 This port will always keep the same license as the original Java Metrics library.
 
