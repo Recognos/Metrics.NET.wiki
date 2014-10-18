@@ -1,0 +1,1 @@
+For any issues please use the [GitHub issues](https://github.com/etishor/Metrics.NET/issues). I'm also on twitter as @etishor so if you have questions, there is a chance you will get a faster answer by pinging me there.
