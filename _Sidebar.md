@@ -7,3 +7,4 @@
     * [Histograms](https://github.com/etishor/Metrics.NET/wiki/Histograms)
     * [Timers](https://github.com/etishor/Metrics.NET/wiki/Timers)
 1. [Grouping & Organizing Metrics](https://github.com/etishor/Metrics.NET/wiki/Grouping-&-Organizing-Metrics)
+1. [Health Checks](https://github.com/etishor/Metrics.NET/wiki/Health-Checks)
