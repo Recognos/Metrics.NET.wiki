@@ -1,4 +1,5 @@
 1. [Welcome To Metrics.NET](https://github.com/etishor/Metrics.NET/wiki/Welcome-to-Metrics.NET)
+1. [Getting Started](https://github.com/etishor/Metrics.NET/wiki/Getting-Started)
 1. [Available Metrics](https://github.com/etishor/Metrics.NET/wiki/Available-Metrics)
     * [Gauges](https://github.com/etishor/Metrics.NET/wiki/Gauges)
     * [Counters](https://github.com/etishor/Metrics.NET/wiki/Counters)
