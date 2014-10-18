@@ -13,4 +13,5 @@
 1. [Metrics Adapters](https://github.com/etishor/Metrics.NET/wiki/Metrics-Adapters)
     * [Nancy Metrics Adapter](https://github.com/etishor/Metrics.NET/wiki/Nancy-Metrics-Adapter)
     * [OWIN Metrics Adapter](https://github.com/etishor/Metrics.NET/wiki/OWIN-Metrics-Adapter)
+    * [WebApi Metrics Adapter](https://github.com/etishor/Metrics.NET/wiki/Web-Api)
     * [NLog Metrics Adapter (unpublished)](https://github.com/etishor/Metrics.NET/blob/master/Src/Adapters/Metrics.NLog/NLogReportsConfigExtensions.cs)
