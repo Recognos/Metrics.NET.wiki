@@ -12,5 +12,5 @@
 1. [Metrics Visualization](https://github.com/etishor/Metrics.NET/wiki/Metrics-Visualization)
 1. [Metrics Adapters](https://github.com/etishor/Metrics.NET/wiki/Metrics-Adapters)
     * [Nancy Metrics Adapter](https://github.com/etishor/Metrics.NET/wiki/Nancy-Metrics-Adapter)
-    * [OWIN Metrics Adapter](https://github.com/etishor/Metrics.NET/wiki/OWIN-Metrics-Adapter) - thanks to [Allan Hardy](https://github.com/alhardy)
-    * [NLog Metrics Adapter](https://github.com/etishor/Metrics.NET/blob/master/Src/Adapters/Metrics.NLog/NLogReportsConfigExtensions.cs) (not yet final)
+    * [OWIN Metrics Adapter](https://github.com/etishor/Metrics.NET/wiki/OWIN-Metrics-Adapter)
+    * [NLog Metrics Adapter (unpublished)](https://github.com/etishor/Metrics.NET/blob/master/Src/Adapters/Metrics.NLog/NLogReportsConfigExtensions.cs)
