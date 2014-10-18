@@ -8,7 +8,7 @@ One of the main goals of the library is to have a minimal impact on the measured
 ##Who is it for?
 [Developers](https://www.youtube.com/watch?v=8To-6VIJZRE) that want to see what is happening inside their systems at run-time. 
 
-Any application, from a long running web service to a console app can benefit from measuring what is happening while they run. 
+Any application, from a long running service to a console app can benefit from measuring what is happening while they are running. 
 
 ##Getting Started
 To start using the library, install the [Metrics.NET](https://www.nuget.org/packages/Metrics.NET/) NuGet package, using the package management UI or from the package management console run:
