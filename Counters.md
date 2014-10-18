@@ -3,7 +3,8 @@ Counters represent 64-bit integer values that can be incremented and decremented
 ```csharp
     public class Cache
     {
-        private static readonly Counter counter = Metric.Counter("ItemsInCache", Unit.Items);
+        private static readonly Counter counter = 
+            Metric.Counter("ItemsInCache", Unit.Items);
 
         private void AddItems(object[] items)
         {
@@ -27,7 +28,8 @@ The Metrics.NET Counter also provides the ability to track counters for each ite
 ```csharp
 public class SetCounterSample
 {
-    private readonly Counter commandCounter = Metric.Counter("Command Counter", Unit.Custom("Commands"));
+    private readonly Counter commandCounter = 
+        Metric.Counter("Command Counter", Unit.Custom("Commands"));
 
     public interface Command { }
     public class SendEmail : Command { }
