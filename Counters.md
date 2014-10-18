@@ -1,5 +1,7 @@
 Counters represent 64-bit integer values that can be incremented and decremented.
 
+Gauges are registered by calling the appropriate methods on the static Metric class or on a child MetricsContext. See metrics grouping & organization for details.
+
 ```csharp
     public class Cache
     {
