@@ -22,67 +22,19 @@ Any application, from a long running service to a web app to a console app can b
 
 For a very good introduction on why metrics are necesary I highly recommand Coda Hale's [talk about metrics](https://www.youtube.com/watch?v=czes-oa0yik) and [slides](https://dl.dropboxusercontent.com/u/2744222/2011-04-09-Metrics-Metrics-Everywhere.pdf).
 
-##Getting Started
-To start using the library, install the [Metrics.NET](https://www.nuget.org/packages/Metrics.NET/) NuGet package, using the package management UI or from the package management console run:
-
-    Install-Package Metrics.NET
-
-Add the following Metrics.NET configuration code somewhere in the initialization section of your application:
-
-```csharp
-using Metrics;
-
-Metric.Config
-    .WithHttpEndpoint("http://localhost:1234/")
-    .WithAllCounters();
-```
-
-Run the application and point a web browser to http://localhost:1234/ 
-
-The Metrics Visualization App should already have a number of Gauges that are captured from various performance counters.
-
-You can now start measuring things: 
-
-```csharp
-public class SampleMetrics
-{
-    private readonly Timer timer = Metric.Timer("Requests", Unit.Requests);
-    private readonly Counter counter = Metric.Counter("ConcurrentRequests", Unit.Requests);
-
-    public void Request(int i)
-    {
-        this.counter.Increment();
-        using (this.timer.NewContext()) // measure until disposed
-        {
-            // do some work
-        }
-        this.counter.Decrement();
-    }
-}
-```
-
-##Documentation
-
-* [Available Metrics](https://github.com/etishor/Metrics.NET/wiki/Available-Metrics)
-* [Health Checks](https://github.com/etishor/Metrics.NET/wiki/Health-Checks)
-* [Metric Visualization](https://github.com/etishor/Metrics.NET/wiki/Metrics-Visualization)
-* [NancyFx Adapter](https://github.com/etishor/Metrics.NET/wiki/NancyFX-Metrics-Adapter)
-* [Owin Adapter](https://github.com/etishor/Metrics.NET/wiki/OWIN-Metrics-Adapter)
-
-The [Samples](https://github.com/etishor/Metrics.NET/tree/master/Samples) folder in the repository contains some usage samples.
-
-##Visualization Demo
+## Visualization Demo
 The visualization app is also avaliable on github: [Metrics.NET.FlotVisualization](https://github.com/etishor/Metrics.NET.FlotVisualization). 
 
 A demo of the visualization app is available [here](http://www.erata.net/Metrics.NET/demo/). This demo uses fake, generated values for the metrics.
 
-##License
-.NET Port of the awesome [Java metrics library by Coda Hale](https://github.com/dropwizard/metrics)
-
+## Why another port
 This port is also inspired and contains some code from [Daniel Crenna's port](https://github.com/danielcrenna/metrics-net) of the same library.
 
 I have decided to write another .NET port of the same library since Daniel does not actively maintain metrics-net. 
 I've also wanted to better understand the internals of the library and try to provide a better API, more suitable for the .NET world.
+
+##License
+.NET Port of the awesome [Java metrics library by Coda Hale](https://github.com/dropwizard/metrics)
 
 This port will always keep the same license as the original Java Metrics library.
 
