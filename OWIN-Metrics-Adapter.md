@@ -4,7 +4,7 @@ The [OWIN](http://owin.org/) adapter exposes the metrics provided by the [Metric
 ##Instalation
 The OWIN Metrics Adapter is available on NuGet and can be installed with the following command:
 
-    Install-Package Owin.Metrics
+    Install-Package Owin.Metrics -Pre
 
 ##Adapter Usage
 The Owin.Metrics adapter providers the following Global configurable metrics:
@@ -14,7 +14,8 @@ The Owin.Metrics adapter providers the following Global configurable metrics:
 * Global Error Meter (measures count and rate at which requests return errors)
 * Global Active Requests Counter (number of current concurrent requests)
 
-The the values of the current metrics can be accessed (if enabled) at the following endpoints:
+The values of the current metrics can be accessed (if enabled) at the following endpoints:
+
 * /metrics/ - as visualization app that uses the json endpoint for updates
 * /text - as human readable text
 * /json - as JSON - defaults to version one. For later versions use /v{version-number}/json
@@ -23,59 +24,68 @@ The the values of the current metrics can be accessed (if enabled) at the follow
 To enable the Global metrics, in the Configuration method of your OWIN StartUp class you need to add:
 
 ```csharp
-     public void Configuration(IAppBuilder app)
-        {
-            JsonConvert.DefaultSettings = () => new JsonSerializerSettings
-            {
-                Formatting = Formatting.Indented,
-                ContractResolver = new CamelCasePropertyNamesContractResolver()
-            };
+public void Configuration(IAppBuilder app)
+{
+    var httpconfig = new HttpConfiguration();
+    httpconfig.MapHttpAttributeRoutes();
 
-            app.UseMetrics(metrics => metrics.WithReporting(r => r.WithConsoleReport(TimeSpan.FromSeconds(30))),
-                owinMetrics => owinMetrics.RegisterAllMetrics());
+    // Sets the route template for the current request in the OWIN context
+    httpconfig.MessageHandlers.Add(new SetOwinRouteTemplateMessageHandler());
 
-            var httpConfig = new HttpConfiguration();
-            httpConfig.MapHttpAttributeRoutes();
+    Metric.Config
+        .WithAllCounters()
+        .WithReporting(r => r.WithConsoleReport(TimeSpan.FromSeconds(30)))
+        .WithOwin(middleware => app.Use(middleware), config => config
+            .WithRequestMetricsConfig(c => c.WithAllOwinMetrics())
+            .WithMetricsEndpoint()
+        );
 
-            app.UseWebApi(httpConfig);
-        }
+    app.UseWebApi(httpconfig);
+}
 ```
 
 Endpoints can be changed and enabled/disabled through the optional configuration class on the OWIN app builder extension UseMetrics.
 
 ```csharp
-    app.UseMetrics(metrics => metrics.WithReporting(r => r.WithConsoleReport(TimeSpan.FromSeconds(30))),
-                owinMetrics => owinMetrics.RegisterAllMetrics(), endpointConfig =>
-                {
-                    endpointConfig.MetricsHealthEndpoint(endpoint: "new-healthcheck-endpoint");
-                    endpointConfig.MetricsPingEndpoint(endpoint: "new-ping-endpoint");
-                    endpointConfig.MetricsJsonEndpoint(endpoint: "new-json-endpoint");
-                    endpointConfig.MetricsTextEndpoint(enabled: false);
-                    endpointConfig.MetricsEndpoint(enabled: false);
-                });
+Metric.Config
+    .WithOwin(middleware => app.Use(middleware), config => config
+        .WithMetricsEndpoint(endpointConfig =>
+        {
+            endpointConfig
+                .MetricsHealthEndpoint(endpoint: "new-healthcheck-endpoint")
+                .MetricsPingEndpoint(endpoint: "new-ping-endpoint")
+                .MetricsJsonEndpoint(endpoint: "new-json-endpoint")
+                .MetricsTextEndpoint(enabled: false)
+                .MetricsEndpoint(enabled: false);
+        })
+);
 ```
 
 Global metrics can be configured through the owin metrics configuration class, this provides the ability to customise global metrics names and configure only what is need.
 
 ```
-app.UseMetrics(metrics => metrics.WithReporting(r => r.WithConsoleReport(TimeSpan.FromSeconds(30))),
-                owinMetrics =>
-                {
-                    owinMetrics.RegisterErrorsMeter("new-error-meter-name");
-                    owinMetrics.RegisterRequestTimer("new_request-timer-name");
-                });
+Metric.Config
+    .WithOwin(middleware => app.Use(middleware), config => config
+        .WithRequestMetricsConfig(c => 
+            c.WithErrorsMeter("new-error-meter-name")
+                .WithRequestTimer("new_request-timer-name")
+        )
+    );
 ```
 Additional custom metrics can by registered using the Metric static class in the Metrics.NET library.
 
 The OWIN middleware is able to ignore specified endpoints from metrics calculation. The endpoints can be set via the metrics config as an array of regex patterns.
 
 ```
-             Metric.Config
-                .WithOwin(middleware => app.Use(middleware), config => config
-                    .WithRequestMetricsConfig(c => c.WithAllOwinMetrics(), new[]
-                    {
-                        new Regex("(?i)^FirstRouteToIgnore"),
-                        new Regex("(?i)^SecondRouteToIgnore")
-                    })
-                );
+Metric.Config               
+    .WithOwin(middleware => app.Use(middleware), config => config
+        .WithRequestMetricsConfig(c => c.WithAllOwinMetrics(), new[]
+        {
+            new Regex("(?i)^sampleignore"),
+            new Regex("(?i)^metrics"),
+            new Regex("(?i)^health"), 
+            new Regex("(?i)^json")
+            })
+        .WithMetricsEndpoint()
+    );
 ```
