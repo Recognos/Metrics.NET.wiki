@@ -1,4 +1,4 @@
-A Histogram measures the distribution of values in a stream of data. From the [Java library documentation](http://metrics.codahale.com/manual/core/#man-core-histograms)
+A Histogram measures the distribution of values in a stream of data. From the [Java library documentation](https://dropwizard.github.io/metrics/3.1.0/manual/core/#histograms)
 
 > Histogram metrics allow you to measure not just easy things like the min, mean, max, and standard deviation of values, but also [quantiles](http://en.wikipedia.org/wiki/Quantile) like the median or 95th percentile.
 
