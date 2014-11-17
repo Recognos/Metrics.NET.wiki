@@ -23,9 +23,9 @@ Metric.Config.WithReporting(report => report
 ```
 
 ###Human Readable text file
-Schedule a human readable text repot to be appended to a file every 30 seconds
+Schedule a human readable text version of the current metrics to be written to a file every 1 minute:
 
 ```csharp
 Metric.Config.WithReporting(report => report
-    .WithTextFileReport(@"C:\temp\reports\metrics.txt", TimeSpan.FromSeconds(10));
+    .WithTextFileReport(@"C:\temp\reports\metrics.txt", TimeSpan.FromMinutes(1));
 ```
