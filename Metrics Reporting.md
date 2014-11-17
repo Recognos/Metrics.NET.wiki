@@ -14,19 +14,22 @@ The visualization app is now available at [Metrics.NET.FlotVisualization](https:
 Schedule a console report to be run and displayed every 10 seconds:
 
 ```csharp
-    Metric.Config.WithReporting(report => report.WithConsoleReport(TimeSpan.FromSeconds(30));
+Metric.Config.WithReporting(report => report
+    .WithConsoleReport(TimeSpan.FromSeconds(30));
 ```
 
 ###CSV File Report
 Schedule a line to be appended for each metric to a csv file:
 
 ```csharp
-    Metric.Config.WithReporting(report => report.WithCSVReports(@"c:\temp\reports\", TimeSpan.FromSeconds(10));
+Metric.Config.WithReporting(report => report
+    .WithCSVReports(@"c:\temp\reports\", TimeSpan.FromSeconds(10));
 ```
 
 ###Human Readable text file
 Schedule a human readable text repot to be appended to a file every 30 seconds
 
 ```csharp
-    Metric.Config.WithReporting(report => report.WithTextFileReport(@"C:\temp\reports\metrics.txt", TimeSpan.FromSeconds(10));
+Metric.Config.WithReporting(report => report
+    .WithTextFileReport(@"C:\temp\reports\metrics.txt", TimeSpan.FromSeconds(10));
 ```
