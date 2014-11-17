@@ -1,14 +1,10 @@
-###Http with Charting App
-Start a HttpListener that will serve the visualization app and json & text
+The Metrics.NET library provides the following out of the box implementations for reporting or visualizing metrics:
 
-```csharp
-    Metric.Config.WithHttpEndpoint("http://localhost:1234/");
-```
-
-Run app and open http://localhost:1234/ in a browser.
-If you are using NancyFx see [Nancy Adapter](https://github.com/etishor/Metrics.NET/wiki/NancyFX-Metrics-Adapter)
-
-The visualization app is now available at [Metrics.NET.FlotVisualization](https://github.com/etishor/Metrics.NET.FlotVisualization). 
+* [Http Endpoint: JSON, text and charting app](https://github.com/etishor/Metrics.NET/wiki/Http-Endpoint-with-Charting-App)
+* Console Metrics 
+* CSV File per Metric
+* Human Readable text file
+* [Graphite](https://github.com/etishor/Metrics.NET/wiki/Graphite-Report)
 
 ###Console Report
 Schedule a console report to be run and displayed every 10 seconds:
