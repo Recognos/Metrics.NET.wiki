@@ -9,7 +9,12 @@
 1. [Grouping & Organizing Metrics](https://github.com/etishor/Metrics.NET/wiki/Grouping-&-Organizing-Metrics)
 1. [Metric Configuration](https://github.com/etishor/Metrics.NET/wiki/Configuration)
 1. [Health Checks](https://github.com/etishor/Metrics.NET/wiki/Health-Checks)
-1. [Metrics Visualization](https://github.com/etishor/Metrics.NET/wiki/Metrics-Visualization)
+1. [Metrics Reporting & Visualization](https://github.com/etishor/Metrics.NET/wiki/Metrics-Reporting-&-Visualization)
+    * Console
+    * Web & HTTP
+    * CSV File
+    * Text File
+    * String Report
 1. [Metrics Adapters](https://github.com/etishor/Metrics.NET/wiki/Metrics-Adapters)
     * [Nancy Metrics Adapter](https://github.com/etishor/Metrics.NET/wiki/Nancy-Metrics-Adapter)
     * [OWIN Metrics Adapter](https://github.com/etishor/Metrics.NET/wiki/OWIN-Metrics-Adapter)
