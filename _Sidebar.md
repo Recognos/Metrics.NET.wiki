@@ -10,7 +10,7 @@
 1. [Metric Configuration](https://github.com/etishor/Metrics.NET/wiki/Configuration)
 1. [Health Checks](https://github.com/etishor/Metrics.NET/wiki/Health-Checks)
 1. [Metrics Reporting](https://github.com/etishor/Metrics.NET/wiki/Metrics-Reporting)
-    * [Http Endpoint with Charting App](https://github.com/etishor/Metrics.NET/wiki/Http-Endpoint-with-Charting-App)
+    * [Http Endpoint](https://github.com/etishor/Metrics.NET/wiki/Http-Endpoint-with-Charting-App)
     * [Graphite](https://github.com/etishor/Metrics.NET/wiki/Graphite-Report)
 1. [Metrics Adapters](https://github.com/etishor/Metrics.NET/wiki/Metrics-Adapters)
     * [Nancy Metrics Adapter](https://github.com/etishor/Metrics.NET/wiki/Nancy-Metrics-Adapter)
