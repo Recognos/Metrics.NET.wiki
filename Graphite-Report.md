@@ -1,3 +1,5 @@
+_Sending Metrics to Graphite is a new feature and should be considered alpha quality. Any feedback will be appreciated._
+
 The Metrics.NET library also implements a GraphiteReport which allows your application to constantly stream metric values to a [Graphite](http://graphite.wikidot.com/) server:
 
 ```csharp
