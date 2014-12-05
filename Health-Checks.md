@@ -27,7 +27,7 @@ public static void RegisterHealthChecks()
         }
     });
 
-    HealthChecks.RegisterHealthCheck("SampleOperatoin", () => SampleOperation());
+    HealthChecks.RegisterHealthCheck("SampleOperation", () => SampleOperation());
 }
 ```
 
