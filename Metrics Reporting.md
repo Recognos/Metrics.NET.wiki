@@ -6,6 +6,7 @@ The Metrics.NET library provides the following out of the box implementations fo
 * [Human Readable text file](https://github.com/etishor/Metrics.NET/wiki/Metrics-Reporting#human-readable-text-file)
 * [Graphite](https://github.com/etishor/Metrics.NET/wiki/Graphite-Report)
 * [InfluxDb](https://github.com/etishor/Metrics.NET/wiki/InfluxDb)
+* [ElasticSearch](https://github.com/etishor/Metrics.NET/wiki/ElasticSearch)
 
 ###Console Report
 Schedule a console report to be run and displayed every 10 seconds:
