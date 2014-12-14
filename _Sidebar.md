@@ -13,6 +13,7 @@
     * [Http Endpoint](https://github.com/etishor/Metrics.NET/wiki/Http-Endpoint-with-Charting-App)
     * [Graphite](https://github.com/etishor/Metrics.NET/wiki/Graphite-Report)
     * [InfluxDb](https://github.com/etishor/Metrics.NET/wiki/InfluxDb)
+    * [ElasticSearch](https://github.com/etishor/Metrics.NET/wiki/ElasticSearch)
 1. [Metrics Adapters](https://github.com/etishor/Metrics.NET/wiki/Metrics-Adapters)
     * [Nancy Metrics Adapter](https://github.com/etishor/Metrics.NET/wiki/Nancy-Metrics-Adapter)
     * [OWIN Metrics Adapter](https://github.com/etishor/Metrics.NET/wiki/OWIN-Metrics-Adapter)
