@@ -20,7 +20,7 @@ The following settings can be placed in the app.config ( or web.config ) file to
 
 ```xml
 <!-- Completely disable all metrics -->
-<add key="Metrics.CompetelyDisableMetrics" value="true"/>
+<add key="Metrics.CompletelyDisableMetrics" value="true"/>
 
 <!-- Equivalent of calling Metric.Config.WithHttpEndpoint("http://localhost:1234/") -->
 <add key="Metrics.HttpListener.HttpUriPrefix" value="http://localhost:1234/"/>
