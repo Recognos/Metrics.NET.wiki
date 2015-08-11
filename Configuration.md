@@ -1,9 +1,9 @@
 Configuration of the metrics library can be done using the Config property of the static Metric class. 
 ##### Global context name
-The root context name for metrics inside a process can be configured in the following ways (in decreasing order of priority:
+The root context name for metrics inside a process can be configured in the following ways (in decreasing order of priority):
 
 1. Set the environment variable: Metrics.GlobalContextName
-2. Set the app settings kay Metrics.GlobalContextName
+2. Set the app settings key Metrics.GlobalContextName
 3. If none of the above is set the default is MachineName.ProcessName
 
 The global context name can contain the following variable placeholders:
