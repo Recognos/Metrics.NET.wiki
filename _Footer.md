@@ -1,1 +1,1 @@
-For any issues please use the [GitHub issues](https://github.com/Recognos/Metrics.NET/issues). For questions you can also ping me on [Twitter ( @etishor )](https://twitter.com/etishor). 
+For any issues please use the [GitHub issues](https://github.com/Recognos/Metrics.NET/issues). For any other questions and ideas feel free to ping us: [@PaulParau](https://twitter.com/PaulParau), [@HinteaDan](https://twitter.com/hinteadan), [@BogdanGaliceanu](https://twitter.com/bogdangaliceanu).
