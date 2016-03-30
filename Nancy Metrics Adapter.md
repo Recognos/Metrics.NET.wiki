@@ -1,6 +1,6 @@
 ##About
 The NancyFx adapter adds the metrics provided by the [Metrics.NET](https://github.com/etishor/Metrics.NET) to the awesome [NancyFx](http://nancyfx.org/) web framework.
-The adapter registers metrics related to Nancy's functionality, but also configures a route where the metrics can be accessed in JSON and human readable format. A [visualization app](https://github.com/etishor/Metrics.NET/wiki/Metrics.Flot-Visualization) is also provided using the [jquery flot](http://www.flotcharts.org/) library.
+The adapter registers metrics related to Nancy's functionality, but also configures a route where the metrics can be accessed in JSON and human readable format. A [visualization app](https://github.com/Recognos/Metrics.NET/wiki/Metrics.Flot-Visualization) is also provided using the [jquery flot](http://www.flotcharts.org/) library.
 
 ##Instalation
 The NancyFx Metrics Adapter is available on NuGet and can be installed with the following command:

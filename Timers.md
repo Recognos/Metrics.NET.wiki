@@ -1,4 +1,4 @@
-A timer is basically a [histogram](https://github.com/etishor/Metrics.NET/wiki/Histograms) of the duration of a type of event and a [meter](https://github.com/etishor/Metrics.NET/wiki/Meters) of the rate of its occurrence.
+A timer is basically a [histogram](https://github.com/Recognos/Metrics.NET/wiki/Histograms) of the duration of a type of event and a [meter](https://github.com/Recognos/Metrics.NET/wiki/Meters) of the rate of its occurrence.
 
 ##### Timer Sample
 

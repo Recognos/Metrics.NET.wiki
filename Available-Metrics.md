@@ -1,12 +1,12 @@
 The Metrics.NET library provides five types of metrics that can be recorded:
 
-* [Meters](https://github.com/etishor/Metrics.NET/wiki/Meters) record the rate at which an event occurs
-* [Histograms](https://github.com/etishor/Metrics.NET/wiki/Histograms) measure the distribution of values in a stream of data
-* [Timers](https://github.com/etishor/Metrics.NET/wiki/Timers) keep a histogram of the duration of a type of event and a meter of the rate of its occurrence
-* [Counters](https://github.com/etishor/Metrics.NET/wiki/Counters) 64 bit integers that can be incremented or decremented
-* [Gauges](https://github.com/etishor/Metrics.NET/wiki/Gauges) instantaneous values
+* [Meters](https://github.com/Recognos/Metrics.NET/wiki/Meters) record the rate at which an event occurs
+* [Histograms](https://github.com/Recognos/Metrics.NET/wiki/Histograms) measure the distribution of values in a stream of data
+* [Timers](https://github.com/Recognos/Metrics.NET/wiki/Timers) keep a histogram of the duration of a type of event and a meter of the rate of its occurrence
+* [Counters](https://github.com/Recognos/Metrics.NET/wiki/Counters) 64 bit integers that can be incremented or decremented
+* [Gauges](https://github.com/Recognos/Metrics.NET/wiki/Gauges) instantaneous values
 
-Metrics can be created and registered using the methods available on the Metric static class, which is available in the Metrics namespace. Metrics can be grouped into contexts and can have tags applied to them. See [Grouping & Organizing Metrics](https://github.com/etishor/Metrics.NET/wiki/Grouping-&-Organizing-Metrics) for details. 
+Metrics can be created and registered using the methods available on the Metric static class, which is available in the Metrics namespace. Metrics can be grouped into contexts and can have tags applied to them. See [Grouping & Organizing Metrics](https://github.com/Recognos/Metrics.NET/wiki/Grouping-&-Organizing-Metrics) for details. 
 
 ```csharp
 using Metrics;

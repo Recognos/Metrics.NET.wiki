@@ -1,6 +1,6 @@
 Counters represent 64-bit integer values that can be incremented and decremented.
 
-Counters are registered by calling the appropriate methods on the static Metric class or on a child MetricsContext. See [metrics grouping & organization](https://github.com/etishor/Metrics.NET/wiki/Grouping-&-Organizing-Metrics) for details.
+Counters are registered by calling the appropriate methods on the static Metric class or on a child MetricsContext. See [metrics grouping & organization](https://github.com/Recognos/Metrics.NET/wiki/Grouping-&-Organizing-Metrics) for details.
 
 ##### Simple counter sample
 
