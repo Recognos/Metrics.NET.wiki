@@ -18,4 +18,4 @@
     * [Nancy Metrics Adapter](https://github.com/Recognos/Metrics.NET/wiki/Nancy-Metrics-Adapter)
     * [OWIN Metrics Adapter](https://github.com/Recognos/Metrics.NET/wiki/OWIN-Metrics-Adapter)
     * [WebApi Metrics Adapter](https://github.com/Recognos/Metrics.NET/wiki/Web-Api)
-    * [NLog Metrics Adapter (unpublished)](https://github.com/etishor/Metrics.NET/blob/master/Src/Adapters/Metrics.NLog/NLogReportsConfigExtensions.cs)
+    * [NLog Metrics Adapter (unpublished)](https://github.com/Recognos/Metrics.NET/blob/master/Src/Adapters/Metrics.NLog/NLogReportsConfigExtensions.cs)
