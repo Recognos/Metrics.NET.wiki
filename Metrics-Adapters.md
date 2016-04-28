@@ -2,6 +2,7 @@ The Metrics.NET library provides various extension points for pre-packaging metr
 
 Currently the following adapters are available:
 
+* [ASP.NET Core](https://github.com/alhardy/aspnet-metrics/blob/master/README.md)
 * [Nancy Metrics Adapter](https://github.com/Recognos/Metrics.NET/wiki/Nancy-Metrics-Adapter)
 * [OWIN Metrics Adapter](https://github.com/Recognos/Metrics.NET/wiki/OWIN-Metrics-Adapter) - thanks to [Allan Hardy](https://github.com/alhardy)
 * [WebApi Metrics Adapter](https://github.com/Recognos/Metrics.NET/wiki/Web-Api) using OWIN - thanks to [Allan Hardy](https://github.com/alhardy)
