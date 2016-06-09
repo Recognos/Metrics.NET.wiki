@@ -10,6 +10,6 @@ JSON metrics are available at /v2/json (latest version with context support) or 
 
 If you are using NancyFx see [Nancy Adapter](https://github.com/Recognos/Metrics.NET/wiki/Nancy-Metrics-Adapter)
 
-If you are hosting your app inside IIS or any OWIN compatible server, [OWIN Adapter](../OWIN-Metrics-Adapter) is much better option.
+If you are hosting your app inside IIS or any OWIN compatible server, [OWIN Adapter](https://github.com/Recognos/Metrics.NET/wiki/OWIN-Metrics-Adapter) is much better option.
 
 The visualization app is now available at [Metrics.NET.FlotVisualization](https://github.com/etishor/Metrics.NET.FlotVisualization). 
