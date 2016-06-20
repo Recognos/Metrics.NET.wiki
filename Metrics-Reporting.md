@@ -1,6 +1,6 @@
 The Metrics.NET library provides the following out of the box implementations for reporting or visualizing metrics:
 
-* [Http Endpoint: JSON, text and charting app](https://github.com/Recognos/Metrics.NET/wiki/Http-Endpoint-with-Charting-App)
+* [Http Endpoint Reports: JSON, text, charting app and custom reports](https://github.com/Recognos/Metrics.NET/wiki/Http-Endpoint-Reports)
 * [Console Metrics](https://github.com/Recognos/Metrics.NET/wiki/Metrics-Reporting#console-report)
 * [CSV File per Metric](https://github.com/Recognos/Metrics.NET/wiki/Metrics-Reporting#csv-file-report)
 * [Human Readable text file](https://github.com/Recognos/Metrics.NET/wiki/Metrics-Reporting#human-readable-text-file)
