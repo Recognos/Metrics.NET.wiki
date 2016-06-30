@@ -15,6 +15,7 @@
     * [InfluxDb](https://github.com/Recognos/Metrics.NET/wiki/InfluxDb)
     * [ElasticSearch](https://github.com/Recognos/Metrics.NET/wiki/ElasticSearch)
 1. [Metrics Adapters](https://github.com/Recognos/Metrics.NET/wiki/Metrics-Adapters)
+    * [ASP.NET CORE Adapter](https://github.com/alhardy/aspnet-metrics/blob/master/README.md)
     * [Nancy Metrics Adapter](https://github.com/Recognos/Metrics.NET/wiki/Nancy-Metrics-Adapter)
     * [OWIN Metrics Adapter](https://github.com/Recognos/Metrics.NET/wiki/OWIN-Metrics-Adapter)
     * [WebApi Metrics Adapter](https://github.com/Recognos/Metrics.NET/wiki/Web-Api)
