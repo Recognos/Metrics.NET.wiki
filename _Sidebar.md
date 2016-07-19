@@ -10,7 +10,7 @@
 1. [Metric Configuration](https://github.com/Recognos/Metrics.NET/wiki/Configuration)
 1. [Health Checks](https://github.com/Recognos/Metrics.NET/wiki/Health-Checks)
 1. [Metrics Reporting](https://github.com/Recognos/Metrics.NET/wiki/Metrics-Reporting)
-    * [Http Endpoint](https://github.com/Recognos/Metrics.NET/wiki/Http-Endpoint-with-Charting-App)
+    * [Http Endpoint](https://github.com/Recognos/Metrics.NET/wiki/Http-Endpoint-Reports)
     * [Graphite](https://github.com/Recognos/Metrics.NET/wiki/Graphite-Report)
     * [InfluxDb](https://github.com/Recognos/Metrics.NET/wiki/InfluxDb)
     * [ElasticSearch](https://github.com/Recognos/Metrics.NET/wiki/ElasticSearch)
