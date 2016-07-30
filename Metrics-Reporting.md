@@ -7,6 +7,7 @@ The Metrics.NET library provides the following out of the box implementations fo
 * [Graphite](https://github.com/Recognos/Metrics.NET/wiki/Graphite-Report)
 * [InfluxDb](https://github.com/Recognos/Metrics.NET/wiki/InfluxDb)
 * [ElasticSearch](https://github.com/Recognos/Metrics.NET/wiki/ElasticSearch)
+* [External Reporters](https://github.com/Recognos/Metrics.NET/wiki/External-Reporters)
 
 ###Console Report
 Schedule a console report to be run and displayed every 10 seconds:
