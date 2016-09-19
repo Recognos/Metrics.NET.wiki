@@ -8,7 +8,7 @@ The root context name for metrics inside a process can be configured in the foll
 
 The global context name can contain the following variable placeholders:
 * $Env.MachineName$ will be replaced with the machine name
-* $End.ProcessName$ will be replaced with the process name
+* $Env.ProcessName$ will be replaced with the process name
 * $Env.AppDomainAppVirtualPath$ will be replaced with the app virtual path
 * $Env.<name of any environment variable>$ will be replaced with the corresponding environment variable
 
