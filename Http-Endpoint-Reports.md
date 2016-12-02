@@ -21,18 +21,18 @@ JSON metrics are available at /v2/json (latest version with context support) or 
 
 The visualization app is now available at [Metrics.NET.FlotVisualization](https://github.com/etishor/Metrics.NET.FlotVisualization). 
 
-### Custom Endpoints (prerelease)
+### Custom Endpoints
 
 Endpoints that serve metrics in custom formats can also be configured by chaining calls to `MetricsEndpointReports.WithEndpointReport`
 
 ```csharp
 Metric.Config.WithHttpEndpoint("http://localhost:1234/", config => config
-    .WithEndpointReport("/sample", (d, h, c) => new MetricsEndpointResponse("sample", "text/plain")));
+    .WithEndpointReport("sample", (d, h, r) => new MetricsEndpointResponse("sample", "text/plain")));
 ```
 
 A simple way to build a new reporter is to provide an extension method for `MetricsEndpointReports`, which internally calls `MetricsEndpointReports.WithEndpointReport`. Then you can simply configure as follows, without needing to build the response factory inside the configuration block:
 
 ```csharp
 Metric.Config.WithHttpEndpoint("http://localhost:1234/", config => config
-    .WithMyCustomEndpointReport("/sample"/* any other parameters */));
+    .WithMyCustomEndpointReport("sample"/* any other parameters */));
 ```
