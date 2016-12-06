@@ -49,7 +49,7 @@ config.WithCSVReports(@"..\MetricsCSV\", TimeSpan.FromSeconds(10))
 -1  : unlimited
 0   : reporter stops trying to send data once an attempt to push fails (default)
 x>0 : reporter tolerates x consecutive failures. If the number of failures is greater than x, the reporter stops.
-Regardless of setting, each failure is handled by the ErrorHandler.
+Regardless of setting, each failure is handled by the MetricsErrorHandler.
 -->
 <add key="Metrics.Reports.ToleratedConsecutiveFailures" value="3"/>
 ```
