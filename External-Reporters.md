@@ -14,3 +14,8 @@ https://www.nuget.org/packages/Metrics.Reporters.GoogleAnalytics
 https://github.com/DEXSinc/Metrics.NET.Prometheus
 
 https://www.nuget.org/packages/Metrics.NET.Prometheus
+
+### Datadog
+https://github.com/danzel/Metrics.NET.Datadog
+
+https://www.nuget.org/packages/Metrics.NET.Datadog
