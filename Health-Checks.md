@@ -23,7 +23,7 @@ public static void RegisterHealthChecks()
         }
         else
         {
-            return HealthCheckResult.Unhealthy("Disk space ok: {0}", freeDiskSpace);
+            return HealthCheckResult.Healthy("Disk space ok: {0}", freeDiskSpace);
         }
     });
 
