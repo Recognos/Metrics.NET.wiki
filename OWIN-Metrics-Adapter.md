@@ -1,7 +1,7 @@
 ##OWIN Metrics Adapter
 The [OWIN](http://owin.org/) adapter exposes the metrics provided by the [Metrics.NET](https://github.com/etishor/Metrics.NET) as a set of OWIN Middlewares. Routes are configured where metrics and health checks can be accessed in JSON and human readable format. A [visualization app](https://github.com/Recognos/Metrics.NET/wiki/Metrics.Flot-Visualization) is also provided using the [jquery flot](http://www.flotcharts.org/) library.
 
-##Installation
+##Instalation
 The OWIN Metrics Adapter is available on NuGet and can be installed with the following command:
 
     Install-Package Owin.Metrics -Pre
