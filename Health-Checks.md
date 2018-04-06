@@ -31,7 +31,7 @@ public static void RegisterHealthChecks()
 }
 ```
 
-Or you can inherit HealthCheck class and write you own logic:
+Or you can inherit HealthCheck class and write your own logic:
 
 ```csharp
 public class DatabaseHealthCheck : HealthCheck
