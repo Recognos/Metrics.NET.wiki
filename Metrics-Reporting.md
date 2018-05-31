@@ -14,7 +14,7 @@ Schedule a console report to be run and displayed every 10 seconds:
 
 ```csharp
 Metric.Config.WithReporting(report => report
-    .WithConsoleReport(TimeSpan.FromSeconds(30));
+    .WithConsoleReport(TimeSpan.FromSeconds(30)));
 ```
 
 ###CSV File Report
@@ -22,7 +22,7 @@ Schedule a line to be appended for each metric to a csv file:
 
 ```csharp
 Metric.Config.WithReporting(report => report
-    .WithCSVReports(@"c:\temp\reports\", TimeSpan.FromSeconds(10));
+    .WithCSVReports(@"c:\temp\reports\", TimeSpan.FromSeconds(10)));
 ```
 
 ###Human Readable text file
@@ -30,5 +30,5 @@ Schedule a human readable text version of the current metrics to be written to a
 
 ```csharp
 Metric.Config.WithReporting(report => report
-    .WithTextFileReport(@"C:\temp\reports\metrics.txt", TimeSpan.FromMinutes(1));
+    .WithTextFileReport(@"C:\temp\reports\metrics.txt", TimeSpan.FromMinutes(1)));
 ```
