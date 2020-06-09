@@ -14,7 +14,7 @@ Schedule a console report to be run and displayed every 10 seconds:
 
 ```csharp
 Metric.Config.WithReporting(report => report
-    .WithConsoleReport(TimeSpan.FromSeconds(30)));
+    .WithConsoleReport(TimeSpan.FromSeconds(10)));
 ```
 
 ###CSV File Report
